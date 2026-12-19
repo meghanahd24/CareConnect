@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Safety Quiz | CareConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📝 Digital Safety Quiz</h1>
+        <p>Test what you have learned about staying safe online!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">🏠 Home</a>
+        <a href="learn.html">📚 Learn</a>
+        <a href="safety.html">🛡️ Digital Safety</a>
+        <a href="quiz.html">📝 Quiz</a>
+        <a href="feedback.html">💬 Feedback</a>
+    </nav>
+
+    <main class="quiz-container">
+
+        <h2>Let's Test Your Knowledge!</h2>
+        <p>Select the correct answer for each question.</p>
+
+        <form id="quizForm">
+
+            <div class="quiz-question">
+                <h3>1. Should you share your OTP with anyone?</h3>
+
+                <label>
+                    <input type="radio" name="q1" value="correct">
+                    No
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="wrong">
+                    Yes
+                </label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>2. What should you do when you receive a suspicious link?</h3>
+
+                <label>
+                    <input type="radio" name="q2" value="wrong">
+                    Click it immediately
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="correct">
+                    Avoid clicking it
+                </label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>3. Do strong passwords help protect your accounts?</h3>
+
+                <label>
+                    <input type="radio" name="q3" value="correct">
+                    Yes
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="wrong">
+                    No
+                </label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>4. What should you do if an unknown caller asks for your bank details?</h3>
+
+                <label>
+                    <input type="radio" name="q4" value="wrong">
+                    Share the details
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="correct">
+                    End the call and contact your bank through its official number
+                </label>
+            </div>
+
+            <button type="submit" class="quiz-submit">
+                Submit Answers
+            </button>
+
+        </form>
+
+        <div id="quizResult"></div>
+
+        <div class="page-navigation">
+            <a href="safety.html" class="nav-button">⬅ Previous: Safety</a>
+            <a href="feedback.html" class="nav-button">Next: Feedback ➡</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CareConnect | Digital Assistance for Senior Citizens</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

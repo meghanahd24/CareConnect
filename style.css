@@ -1,0 +1,1584 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fc;
+    color: #26364a;
+    line-height: 1.7;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #155b91;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Home Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #dceeff;
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #155b91;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #155b91;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+/* General Sections */
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #155b91;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* Learning Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #155b91;
+    margin-bottom: 12px;
+}
+
+button {
+    background-color: #1976b9;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 18px;
+    font-size: 16px;
+}
+
+button:hover, .btn:hover {
+    background-color: #0c416c;
+}
+
+#tip-box {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #e2f1ff;
+    display: none;
+    text-align: left;
+}
+
+/* Digital Safety */
+.safety-box {
+    background-color: white;
+    padding: 30px;
+    max-width: 750px;
+    margin: 25px auto;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.safety-box li {
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+/* Feedback Form */
+form {
+    max-width: 550px;
+    margin: 25px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #b7c7d5;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#feedbackMessage {
+    color: #176b3a;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #155b91;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+        margin-top: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+}
+#tip-box {
+    line-height: 2;
+    border-left: 5px solid #155b91;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+#tip-box h3 {
+    color: #155b91;
+    margin-bottom: 15px;
+}
+
+#tip-box p {
+    font-size: 18px;
+}
+/* Digital Safety Quiz */
+
+.quiz-box {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.question {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.question h3 {
+    color: #155b91;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.question label {
+    display: block;
+    margin: 12px 0;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.question input {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+}
+
+#quizResult {
+    margin-top: 20px;
+    color: #155b91;
+    text-align: center;
+}
+/* Quiz Answer Results */
+
+.answer-correct {
+    background-color: #e4f7e9;
+    border-left: 5px solid #269653;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.answer-correct h3 {
+    color: #18743c;
+}
+
+.answer-wrong {
+    background-color: #fff0ed;
+    border-left: 5px solid #d94b3d;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.answer-wrong h3 {
+    color: #c0392b;
+}
+
+#quizResult h2 {
+    text-align: center;
+    color: #155b91;
+    margin: 20px 0;
+}
+/* Read Aloud Feature */
+
+.voice-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.voice-controls button {
+    font-size: 17px;
+    padding: 14px 22px;
+}
+/* Improved Home Page */
+
+.hero {
+    background: linear-gradient(135deg, #dceeff, #f4f9ff);
+    padding: 110px 25px;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.welcome {
+    color: #1976b9;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    line-height: 1.3;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 20px auto 30px;
+    font-size: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.secondary-btn {
+    background-color: white;
+    color: #155b91;
+    border: 2px solid #155b91;
+}
+
+.secondary-btn:hover {
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+/* Improved Learning Cards */
+
+.card {
+    border: 1px solid #e1ebf4;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(21, 91, 145, 0.15);
+}
+
+.card button {
+    min-width: 130px;
+    font-weight: bold;
+}
+/* Improved Navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    padding: 8px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #2879ad;
+    text-decoration: none;
+}
+/* CareConnect New Colourful Design */
+
+:root {
+    --primary: #4169E1;
+    --secondary: #805AD5;
+    --green: #38A169;
+    --orange: #ED8936;
+    --pink: #D95787;
+    --background: #F5F7FF;
+    --dark: #24324A;
+}
+
+body {
+    background: var(--background);
+    color: var(--dark);
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: linear-gradient(
+        90deg,
+        #4169E1,
+        #805AD5
+    );
+}
+
+section {
+    background: transparent;
+}
+
+.card {
+    border-radius: 18px;
+    border-top: 5px solid var(--primary);
+    padding: 30px;
+    background: white;
+}
+
+.card:nth-child(2) {
+    border-top-color: var(--green);
+}
+
+.card:nth-child(3) {
+    border-top-color: var(--orange);
+}
+
+.card:nth-child(4) {
+    border-top-color: var(--pink);
+}
+
+button {
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+footer {
+    background: linear-gradient(
+        90deg,
+        #4169E1,
+        #805AD5
+    );
+}
+
+/* ===== LEARN PAGE ===== */
+
+.learn-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.learn-container h2 {
+    color: #4169E1;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.learn-container > p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.learn-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.learn-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s ease;
+    border-bottom: 5px solid #805AD5;
+}
+
+.learn-card:hover {
+    transform: translateY(-7px);
+}
+
+.learn-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.learn-card h3 {
+    color: #24324A;
+    font-size: 23px;
+}
+
+.learn-card p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.learn-card button,
+.read-buttons button {
+    background: #4169E1;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.learn-card button:hover,
+.read-buttons button:hover {
+    background: #805AD5;
+}
+
+.tip-box {
+    background: #EEF2FF;
+    border-left: 6px solid #4169E1;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 35px;
+    text-align: left;
+    min-height: 100px;
+    line-height: 1.8;
+}
+
+.tip-box h3 {
+    color: #4169E1;
+}
+
+.read-buttons {
+    margin: 20px;
+}
+
+.page-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.page-navigation a {
+    background: #805AD5;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+.page-navigation a:hover {
+    background: #4169E1;
+}
+
+/* Mobile-friendly layout */
+
+@media (max-width: 650px) {
+    .learn-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .page-navigation {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* DIGITAL SAFETY PAGE */
+
+.safety-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.safety-intro {
+    font-size: 19px;
+    line-height: 1.7;
+    margin: 15px auto 30px;
+    max-width: 850px;
+}
+
+.safety-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.safety-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.safety-card:hover {
+    transform: translateY(-5px);
+}
+
+.safety-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.safety-card h3 {
+    color: #4169E1;
+    margin-bottom: 12px;
+}
+
+.safety-card p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.safety-warning {
+    background: #FFF4E5;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 35px 0;
+    text-align: left;
+}
+
+.safety-warning h2 {
+    color: #D97706;
+    text-align: center;
+}
+
+.safety-warning li {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 8px 0;
+}
+
+.safety-message {
+    background: #E8F5E9;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 30px 0;
+}
+
+.safety-message h2 {
+    color: #2F855A;
+}
+
+.safety-message p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+    .safety-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .safety-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* QUIZ PAGE */
+
+.quiz-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.quiz-container > p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.quiz-question {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.quiz-question h3 {
+    color: #4169E1;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+.quiz-question label {
+    display: block;
+    font-size: 18px;
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+.quiz-question input {
+    margin-right: 10px;
+    transform: scale(1.3);
+}
+
+.quiz-submit {
+    background: #4169E1;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 10px;
+    font-size: 19px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+.quiz-submit:hover {
+    background: #3054B5;
+}
+
+#quizResult {
+    margin: 25px 0;
+    text-align: left;
+    font-size: 18px;
+}
+
+#quizResult h2,
+#quizResult h3 {
+    text-align: center;
+}
+
+.answer-correct {
+    background: #E8F5E9;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
+.answer-wrong {
+    background: #FDECEC;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    .quiz-question {
+        padding: 18px;
+    }
+}
+
+/* QUIZ ALIGNMENT FIX */
+
+.quiz-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.quiz-container h2 {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.quiz-container > p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.quiz-question {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 25px 30px;
+    margin: 22px auto;
+    text-align: left;
+}
+
+.quiz-question h3 {
+    text-align: left;
+    line-height: 1.5;
+}
+
+.quiz-question label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.5;
+    margin: 16px 0;
+}
+
+.quiz-question input[type="radio"] {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.quiz-submit {
+    display: block;
+    margin: 30px auto;
+}
+
+#quizResult {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 30px auto;
+}
+
+.page-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+    .quiz-container {
+        width: 95%;
+        padding: 5px;
+    }
+
+    .quiz-question {
+        padding: 18px;
+    }
+
+    .page-navigation {
+        justify-content: center;
+    }
+}
+
+/* FINAL QUIZ OPTION ALIGNMENT FIX */
+
+.quiz-question label {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    width: 100%;
+    text-align: left !important;
+    gap: 12px;
+    margin: 18px 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.quiz-question label input[type="radio"] {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+.quiz-question label {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* FEEDBACK PAGE */
+
+.feedback-container {
+    width: 90%;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.feedback-container h2 {
+    text-align: center;
+    color: #4169E1;
+}
+
+.feedback-intro {
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.feedback-field {
+    margin-bottom: 22px;
+}
+
+.feedback-field label {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.feedback-field input,
+.feedback-field select,
+.feedback-field textarea {
+    width: 100%;
+    padding: 14px;
+    font-size: 17px;
+    border: 1px solid #CBD5E0;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.feedback-field textarea {
+    resize: vertical;
+}
+
+.feedback-submit {
+    display: block;
+    margin: 25px auto 10px;
+    padding: 14px 30px;
+    background: #4169E1;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.feedback-submit:hover {
+    background: #3054B5;
+}
+
+#feedbackMessage {
+    text-align: center;
+    color: #2F855A;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+@media (max-width: 600px) {
+    .feedback-container {
+        width: 95%;
+        padding: 20px;
+    }
+}
+
+/* =================================
+   CARECONNECT DARK BLUE THEME
+================================= */
+
+body {
+    background-color: #101827;
+    color: #E8EEF8;
+}
+
+/* Header */
+header {
+    background: #172B4D;
+    color: white;
+}
+
+/* Navigation */
+nav {
+    background: #1D3557;
+}
+
+nav a {
+    color: #FFFFFF;
+}
+
+nav a:hover {
+    background: #4169E1;
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: #8AB4FF;
+}
+
+/* Learning cards */
+.learn-card,
+.safety-card,
+.quiz-question,
+.feedback-container {
+    background: #1E293B;
+    color: #E8EEF8;
+    border: 1px solid #33445F;
+}
+
+/* Paragraphs and labels */
+p,
+label,
+li {
+    color: #D5DEEC;
+}
+
+/* Learning and safety icons */
+.learn-icon,
+.safety-icon {
+    color: #8AB4FF;
+}
+
+/* Tutorial instruction box */
+.tip-box {
+    background: #243B5A;
+    color: #FFFFFF;
+    border: 1px solid #4169E1;
+}
+
+/* Safety warning */
+.safety-warning {
+    background: #49351F;
+    color: #FFF0D0;
+}
+
+.safety-warning h2 {
+    color: #FFC66D;
+}
+
+/* Safety message */
+.safety-message {
+    background: #183D36;
+    color: #D7FBE8;
+}
+
+.safety-message h2 {
+    color: #78D6A8;
+}
+
+/* Form fields */
+.feedback-field input,
+.feedback-field select,
+.feedback-field textarea {
+    background: #172337;
+    color: white;
+    border: 1px solid #526783;
+}
+
+.feedback-field input::placeholder,
+.feedback-field textarea::placeholder {
+    color: #B5C2D3;
+}
+
+/* Buttons */
+button,
+.nav-button {
+    background: #4169E1;
+    color: white;
+    border: none;
+}
+
+button:hover,
+.nav-button:hover {
+    background: #3054B5;
+}
+
+/* Quiz results */
+.answer-correct {
+    background: #183D36;
+    color: #D7FBE8;
+}
+
+.answer-wrong {
+    background: #482B35;
+    color: #FFE0E5;
+}
+
+#quizResult,
+#feedbackMessage {
+    color: #E8EEF8;
+}
+
+/* Footer */
+footer {
+    background: #172B4D;
+    color: #FFFFFF;
+}
+
+/* Smooth appearance */
+* {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* HOME PAGE - FINAL DARK THEME FIX */
+
+.hero {
+    background: linear-gradient(135deg, #101827, #1D3557) !important;
+    color: #FFFFFF !important;
+}
+
+.hero-content {
+    background: transparent !important;
+}
+
+.hero .welcome {
+    color: #60A5FA !important;
+}
+
+.hero h2 {
+    color: #FFFFFF !important;
+}
+
+.hero-content p:not(.welcome) {
+    color: #D5DEEC !important;
+}
+
+.hero-buttons .btn {
+    background: #4169E1 !important;
+    color: #FFFFFF !important;
+    border: 2px solid #4169E1 !important;
+}
+
+.hero-buttons .secondary-btn {
+    background: transparent !important;
+    color: #FFFFFF !important;
+    border: 2px solid #8AB4FF !important;
+}
+
+.hero-buttons .btn:hover {
+    background: #3054B5 !important;
+}
+
+/* =====================================
+   CARECONNECT - ALL OTHER PAGES DARK THEME
+===================================== */
+
+/* COMMON PAGE BACKGROUND */
+
+body {
+    background: #101827 !important;
+    color: #E8EEF8 !important;
+}
+
+/* HEADINGS AND TEXT */
+
+.learn-container h2,
+.safety-container h2,
+.quiz-container h2,
+.feedback-container h2 {
+    color: #8AB4FF !important;
+}
+
+.learn-container p,
+.safety-container p,
+.quiz-container p,
+.feedback-container p {
+    color: #D5DEEC !important;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #1D3557;
+}
+
+nav a {
+    color: white !important;
+}
+
+/* =====================================
+   LEARN PAGE
+===================================== */
+
+.learn-container {
+    background: transparent !important;
+}
+
+.learn-card {
+    background: #1E293B !important;
+    border: 1px solid #33445F;
+    border-bottom: 5px solid #4169E1;
+}
+
+.learn-card h3 {
+    color: #8AB4FF !important;
+}
+
+.learn-card p {
+    color: #D5DEEC !important;
+}
+
+.learn-card button,
+.read-buttons button {
+    background: #4169E1 !important;
+    color: white !important;
+}
+
+.tip-box {
+    background: #243B5A !important;
+    color: #FFFFFF !important;
+    border-left: 6px solid #60A5FA;
+}
+
+.tip-box h3 {
+    color: #8AB4FF !important;
+}
+
+.tip-box p {
+    color: #E8EEF8 !important;
+}
+
+/* =====================================
+   DIGITAL SAFETY PAGE
+===================================== */
+
+.safety-container {
+    background: transparent !important;
+}
+
+.safety-card {
+    background: #1E293B !important;
+    border: 1px solid #33445F;
+}
+
+.safety-card h3 {
+    color: #8AB4FF !important;
+}
+
+.safety-card p {
+    color: #D5DEEC !important;
+}
+
+.safety-warning {
+    background: #49351F !important;
+    color: #FFF0D0 !important;
+}
+
+.safety-warning h2 {
+    color: #FFC66D !important;
+}
+
+.safety-warning li {
+    color: #FFF0D0 !important;
+}
+
+.safety-message {
+    background: #183D36 !important;
+    color: #D7FBE8 !important;
+}
+
+.safety-message h2 {
+    color: #78D6A8 !important;
+}
+
+.safety-message p {
+    color: #D7FBE8 !important;
+}
+
+/* =====================================
+   QUIZ PAGE
+===================================== */
+
+.quiz-container {
+    background: transparent !important;
+}
+
+.quiz-question {
+    background: #1E293B !important;
+    border: 1px solid #33445F;
+}
+
+.quiz-question h3 {
+    color: #8AB4FF !important;
+}
+
+.quiz-question label {
+    color: #E8EEF8 !important;
+}
+
+.quiz-question input {
+    accent-color: #60A5FA;
+}
+
+#quizForm {
+    background: transparent !important;
+}
+
+.quiz-submit {
+    background: #4169E1 !important;
+    color: white !important;
+}
+
+#quizResult h2,
+#quizResult h3 {
+    color: #8AB4FF !important;
+}
+
+#quizResult p {
+    color: #E8EEF8 !important;
+}
+
+.answer-correct {
+    background: #183D36 !important;
+    color: #D7FBE8 !important;
+    border-left: 5px solid #38A169;
+}
+
+.answer-correct h3 {
+    color: #78D6A8 !important;
+}
+
+.answer-wrong {
+    background: #482B35 !important;
+    color: #FFE0E5 !important;
+    border-left: 5px solid #D95787;
+}
+
+.answer-wrong h3 {
+    color: #FF9EAD !important;
+}
+
+/* =====================================
+   FEEDBACK PAGE
+===================================== */
+
+.feedback-container {
+    background: #1E293B !important;
+    border: 1px solid #33445F;
+}
+
+.feedback-container h2 {
+    color: #8AB4FF !important;
+}
+
+.feedback-container p {
+    color: #D5DEEC !important;
+}
+
+.feedback-container form {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.feedback-field label {
+    color: #E8EEF8 !important;
+}
+
+.feedback-field input,
+.feedback-field select,
+.feedback-field textarea {
+    background: #172337 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #526783 !important;
+}
+
+.feedback-field input::placeholder,
+.feedback-field textarea::placeholder {
+    color: #B5C2D3 !important;
+}
+
+.feedback-field select option {
+    background: #172337;
+    color: white;
+}
+
+.feedback-submit {
+    background: #4169E1 !important;
+    color: white !important;
+}
+
+#feedbackMessage {
+    color: #78D6A8 !important;
+}
+
+/* =====================================
+   COMMON FOOTER AND PAGE NAVIGATION
+===================================== */
+
+footer {
+    background: #172B4D !important;
+    color: white !important;
+}
+
+footer p {
+    color: white !important;
+}
+
+.page-navigation a {
+    background: #4169E1 !important;
+    color: white !important;
+}
+
+.page-navigation a:hover {
+    background: #3054B5 !important;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    .learn-container,
+    .safety-container,
+    .quiz-container,
+    .feedback-container {
+        width: 95%;
+    }
+}
+/* FINAL FIX - LEARN PAGE CARDS */
+
+body .learn-container .learn-cards .learn-card {
+    background: #1E293B !important;
+    color: #E8EEF8 !important;
+    border: 1px solid #405575 !important;
+    border-top: 6px solid #4169E1 !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+body .learn-container .learn-cards .learn-card h3 {
+    color: #8AB4FF !important;
+}
+
+body .learn-container .learn-cards .learn-card p {
+    color: #D5DEEC !important;
+}
+
+body .learn-container .learn-cards .learn-card button {
+    background: #4169E1 !important;
+    color: white !important;
+}
+
+/* FIX: LEARN PAGE CARDS */
+
+.card {
+    background-color: #1E293B !important;
+    color: #E8EEF8 !important;
+    border: 1px solid #4169E1 !important;
+    border-top: 5px solid #4169E1 !important;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.25) !important;
+}
+
+.card h3 {
+    color: #8AB4FF !important;
+}
+
+.card p {
+    color: #D5DEEC !important;
+}
+
+.card button {
+    background-color: #4169E1 !important;
+    color: white !important;
+}
+/* Improve Learn Page Colours */
+
+.card:nth-child(1) {
+    border-top-color: #4169E1 !important;
+}
+
+.card:nth-child(2) {
+    border-top-color: #38A169 !important;
+}
+
+.card:nth-child(3) {
+    border-top-color: #ED8936 !important;
+}
+
+.card:nth-child(4) {
+    border-top-color: #D95787 !important;
+}
+
+.learn-container h1,
+.learn-container h2 {
+    color: #8AB4FF !important;
+}
+
+/* DARK THEME FOR TUTORIAL INSTRUCTIONS */
+
+#tip-box {
+    background: #1E293B !important;
+    color: #E8EEF8 !important;
+    border: 1px solid #4169E1 !important;
+    border-left: 6px solid #4169E1 !important;
+}
+
+#tip-box h3 {
+    color: #8AB4FF !important;
+}
+
+#tip-box p,
+#tip-box li,
+#tip-box strong,
+#tip-box b {
+    color: #E8EEF8 !important;
+}
+
+/* =================================
+   CARECONNECT SAFETY ICON DESIGN
+================================= */
+
+.safety-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.safety-card {
+    background: #1E293B !important;
+    border: 1px solid #4169E1;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.safety-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(65, 105, 225, 0.25);
+}
+
+.safety-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #263B61;
+    border: 2px solid #4169E1;
+    border-radius: 50%;
+    font-size: 38px;
+}
+
+.safety-card h3 {
+    color: #8AB4FF !important;
+    margin-bottom: 12px;
+}
+
+.safety-card p {
+    color: #D5DEEC !important;
+    line-height: 1.7;
+}
+
+/* SAFETY WARNING ICON */
+
+.safety-warning {
+    border-left: 6px solid #ED8936;
+}
+
+.safety-message {
+    border: 1px solid #4169E1;
+    border-radius: 18px;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 800px) {
+    .safety-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .safety-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tutorial Illustrations */
+
+.tutorial-illustration {
+    font-size: 55px;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #263B61;
+    border-radius: 15px;
+}
+

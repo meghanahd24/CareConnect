@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn - CareConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Learn with CareConnect</h1>
+        <p>Simple step-by-step technology tutorials for everyone</p>
+    </header>
+
+    <nav>
+        <a href="index.html">🏠 Home</a>
+        <a href="learn.html">📚 Learn</a>
+        <a href="safety.html">🛡️ Digital Safety</a>
+        <a href="quiz.html">📝 Quiz</a>
+        <a href="feedback.html">💬 Feedback</a>
+    </nav>
+
+    <main class="learn-container">
+        <h2>What Would You Like to Learn Today?</h2>
+        <p>Choose a topic to explore easy instructions.</p>
+
+        <div class="learn-cards">
+
+            <div class="learn-card">
+                <div class="learn-icon">💬</div>
+                <h3>Using WhatsApp</h3>
+                <p>Learn to send messages, make calls and share photos.</p>
+                <button onclick="showTip('whatsapp')">Start Learning</button>
+            </div>
+
+            <div class="learn-card">
+                <div class="learn-icon">📍</div>
+                <h3>Using Google Maps</h3>
+                <p>Learn to find places and get directions.</p>
+                <button onclick="showTip('maps')">Start Learning</button>
+            </div>
+
+            <div class="learn-card">
+                <div class="learn-icon">🏦</div>
+                <h3>Online Services</h3>
+                <p>Understand how to use useful online services safely.</p>
+                <button onclick="showTip('services')">Start Learning</button>
+            </div>
+
+            <div class="learn-card">
+                <div class="learn-icon">📹</div>
+                <h3>Video Calling</h3>
+                <p>Learn to connect with family and friends through video calls.</p>
+                <button onclick="showTip('video')">Start Learning</button>
+            </div>
+
+        </div>
+
+        <div id="tip-box" class="tip-box">
+            <h3>Choose a topic to begin!</h3>
+            <p>Your instructions will appear here.</p>
+        </div>
+
+        <div class="read-buttons">
+            <button onclick="readInstructions()">🔊 Read Aloud</button>
+            <button onclick="stopReading()">⏹️ Stop Reading</button>
+        </div>
+    </main>
+
+    <div class="page-navigation">
+        <a href="index.html">⬅ Previous: Home</a>
+        <a href="safety.html">Next: Digital Safety ➡</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

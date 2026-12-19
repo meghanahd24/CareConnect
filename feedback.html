@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | CareConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>💬 Share Your Feedback</h1>
+        <p>Your suggestions help us improve CareConnect!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">🏠 Home</a>
+        <a href="learn.html">📚 Learn</a>
+        <a href="safety.html">🛡️ Digital Safety</a>
+        <a href="quiz.html">📝 Quiz</a>
+        <a href="feedback.html">💬 Feedback</a>
+    </nav>
+
+    <main class="feedback-container">
+
+        <h2>We Value Your Opinion!</h2>
+
+        <p class="feedback-intro">
+            Tell us about your experience using CareConnect.
+            Your feedback helps us make learning easier for everyone.
+        </p>
+
+        <form id="feedbackForm">
+
+            <div class="feedback-field">
+                <label for="name">Your Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+            </div>
+
+            <div class="feedback-field">
+                <label for="experience">How was your experience?</label>
+
+                <select id="experience" required>
+                    <option value="">Select your experience</option>
+                    <option value="Excellent">Excellent</option>
+                    <option value="Good">Good</option>
+                    <option value="Average">Average</option>
+                    <option value="Needs Improvement">Needs Improvement</option>
+                </select>
+            </div>
+
+            <div class="feedback-field">
+                <label for="comments">Your Suggestions</label>
+
+                <textarea
+                    id="comments"
+                    rows="5"
+                    placeholder="Write your suggestions here..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="feedback-submit">
+                Submit Feedback
+            </button>
+
+        </form>
+
+        <div id="feedbackMessage"></div>
+
+        <div class="page-navigation">
+            <a href="quiz.html" class="nav-button">
+                ⬅ Previous: Quiz
+            </a>
+
+            <a href="index.html" class="nav-button">
+                Back to Home 🏠
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CareConnect | Digital Assistance for Senior Citizens</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
